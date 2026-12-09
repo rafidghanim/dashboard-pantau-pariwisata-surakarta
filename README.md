@@ -7,3 +7,7 @@ npm install
 npm run dev      # jalankan lokal
 npm run build    # paket produksi untuk Vercel
 ```
+
+# Live Demo
+
+https://dashboard-pantau-pariwisata-surakar.vercel.app/
